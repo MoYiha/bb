@@ -5,7 +5,7 @@ export const experimentKeys = [
   "serverMove",
   "performanceDiagnostics",
   "pluginUpdates",
-  "requireSignIn",
+  "deviceSignIn",
   "serverRoutes",
 ] as const;
 export const experimentKeySchema = z.enum(experimentKeys);
@@ -25,7 +25,7 @@ export const defaultExperiments: Experiments = {
   serverMove: false,
   performanceDiagnostics: false,
   pluginUpdates: false,
-  requireSignIn: false,
+  deviceSignIn: false,
   serverRoutes: false,
 };
 
@@ -34,6 +34,6 @@ export const earlyAdopterExperiments: Experiments = {
   serverMove: false,
   performanceDiagnostics: false,
   pluginUpdates: true,
-  requireSignIn: false,
+  deviceSignIn: false,
   serverRoutes: true,
 };
